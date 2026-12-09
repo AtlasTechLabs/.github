@@ -1,11 +1,11 @@
-# Atlas Tech Labs
+# Alzoto Tech Labs
 
 Building innovative software solutions and digital products.
 
 ## Current Projects
 
 ### Nexora
-A gamified personal finance platform that helps users build better financial habits through progression systems, quests, achievements, and goal tracking.
+A gamified personal finance platform that helps users build better financial habits.
 
 ## Our Mission
 
